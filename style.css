@@ -10,3 +10,10 @@ header h1{font-size:22px;margin:0;flex:1}.lang{background:none;border:1px solid 
 .count{text-align:center;color:var(--gold);font-weight:700;font-size:20px}
 footer{color:var(--sub);font-size:14px;text-align:center;margin-top:32px}
 [data-l]{display:none}html[lang=ar] [data-l=ar],html[lang=en] [data-l=en]{display:revert}
+.note{color:var(--sub,#aaa);font-size:14px}
+.steps{list-style:none;padding:0;margin:8px 0}.steps li{margin:0 0 14px;font-size:14px;line-height:1.6}
+.gift{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}.gift h4{margin:0 0 6px;font-size:17px}
+.code{display:flex;gap:10px;justify-content:center;align-items:center;margin:12px 0;font:700 22px/1 monospace;letter-spacing:1px;direction:ltr}
+.code button{font:600 14px system-ui;border:1px solid var(--gold);background:none;color:var(--gold);border-radius:12px;padding:8px 14px;cursor:pointer}
+.code button.done{background:var(--gold);color:#111}
+[hidden]{display:none!important}
